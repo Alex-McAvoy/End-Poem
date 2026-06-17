@@ -35,14 +35,6 @@
 
 页面包含 Minecraft 风格字体、背景纹理、背景音乐与访问二维码，适合直接托管到 GitHub Pages 或 Hexo 静态目录中。
 
-## 扫码浏览
-
-<p align="center">
-  <img src="assets/qrcode_bilingual.png" alt="双语页面二维码" width="180">
-  <img src="assets/qrcode_en.png" alt="英文页面二维码" width="180">
-  <img src="assets/qrcode_zh.png" alt="中文页面二维码" width="180">
-</p>
-
 ## 开发指南
 
 ### 项目运行
